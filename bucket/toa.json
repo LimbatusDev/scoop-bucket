@@ -1,0 +1,23 @@
+{
+    "version": "0.1.1",
+    "description": "Desktop player for local music and podcasts",
+    "homepage": "https://github.com/LimbatusDev/toa-player",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/LimbatusDev/toa-player/releases/download/v0.1.1/Toa-0.1.1-windows-x64.zip",
+            "hash": "42d69f460a75f69fbe6e5b05dceb7bb8598a34776232e841e8d76102e97e81af"
+        },
+        "arm64": {
+            "url": "https://github.com/LimbatusDev/toa-player/releases/download/v0.1.1/Toa-0.1.1-windows-arm64.zip",
+            "hash": "a7ab475e3450517e60eca8a73f7fc51812184787b8f9aad8588bfdf17e2c3b04"
+        }
+    },
+    "bin": "toa.exe",
+    "shortcuts": [
+        [
+            "toa.exe",
+            "Toa"
+        ]
+    ]
+}
